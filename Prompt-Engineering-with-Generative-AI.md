@@ -52,5 +52,59 @@ Summarize the below code into short paragraphs
 
 ### Example 3
 Extract the text from the below
+Important Phrase: []
+Important words: [,]
+Cities: [,]
+
+{```}
+
+{Text content}
+
+### Example 4
+Extract the important key words from the blog for SEO or content optimization
+
+{ ### }
+
+{blog}
+
+### Example 5
+Text classification - Determine the sentiment of the content
+
+{ ### }
+
+Content: Hope you are feeling great?
+
+### Example 6
+Conversations - Build the conversations with model, to make the conversions interesting set the temperature to possible high way to see various creative responses.
+
+### Example 7
+Code Generation - 
+# C#
+# Write a code find the factorial of a number 
+
+### Example 8 - Prompt for Code generation for content as mentioned below, if you remove the """ it will follow the mentioned text instructions
+"""
+1. Create a list of names
+2. Create a list of cities
+3. Combine the names with cities
+"""
+
+### Example 9 - The below example fixes the bugs in the code and generate the code output. Said that user need to validate the result
+##### Fix the bugs in the code
+#### Buggy code
+{code}
+#### Fixed code
+
+
+
+
+
+
+
+
+
+
+
+
 
 
