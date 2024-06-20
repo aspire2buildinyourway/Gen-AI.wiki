@@ -24,3 +24,6 @@
 * Using a retrieval augmented generation (RAG) approach to retrieve contextual data from trusted data sources and include it in prompts.
 4. User experience
 Designing the application user interface to constrain inputs to specific subjects or types, or applying input and output validation can mitigate the risk of potentially harmful responses.
+
+## Release and Operate
+Follow the normal process of pre-release, deployment methodologies, support model and roll back plans etc.
