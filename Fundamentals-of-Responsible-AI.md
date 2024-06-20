@@ -19,9 +19,6 @@
 1. Model - Selection of model based on use cases and finetuning the foundations models with your own data
 2. Safety System - The safety system layer includes platform-level configurations and capabilities that help mitigate harm. For example, Azure OpenAI Service includes support for content filters that apply criteria to suppress prompts and responses based on classification of content into four severity levels (safe, low, medium, and high) for four categories of potential harm (hate, sexual, violence, and self-harm).
 3. Metaprompt and grounding
-
-***
-
 * Specifying metaprompts or system inputs that define behavioral parameters for the model.
 * Applying prompt engineering to add grounding data to input prompts, maximizing the likelihood of a relevant, nonharmful output.
 * Using a retrieval augmented generation (RAG) approach to retrieve contextual data from trusted data sources and include it in prompts.
