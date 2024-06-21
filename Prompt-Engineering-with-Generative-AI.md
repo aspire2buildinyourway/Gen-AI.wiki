@@ -27,6 +27,11 @@ While writing any prompt we should consider the below pointers
 * Format : Requirements around the format of the response like display in a single para or as bullet points or summary etc.
 * Additional Information :  Any other helpful context/constraints about the query or background about the question will be help model to generate precise responses.
 
+# Prompt Techniques:
+* Zero-shot and Few-shot prompting - Simple prompt, general prompt with any information to prompt the model, where as few short prompt you will provide some context of what we are asking to do
+* Chain of thought - Solve Complex problems by split into chain of prompts 
+Generated Knowledge - Provide the data and train with own data
+
 ***
 
 lets see how we can do Text Summarization using some of the techniques
