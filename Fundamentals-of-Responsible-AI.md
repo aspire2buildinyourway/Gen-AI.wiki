@@ -27,3 +27,13 @@ Designing the application user interface to constrain inputs to specific subject
 
 ## Release and Operate
 Follow the normal process of pre-release, deployment methodologies, support model and roll back plans etc.
+
+
+# Ethical Considerations
+
+1. Privacy : Any PII leak, remember to specify in the prompt to avoid any PII
+2. Misinformation : Deep fakes, provide the references to credible and peer review sources whenever possible.
+3. Bias/fairness : Discrimination, design the prompts in a neutrality by a balanced review
+4. Ownership/copyright: Ownership of the results, prompt engineering cannot solve.
+5. Transparency: How the data has been generated, detail the reasoning.
+6. Job Displacements: How it impacts the jobs
