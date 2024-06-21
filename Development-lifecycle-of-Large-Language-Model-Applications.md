@@ -1,3 +1,4 @@
+# LLM Apps Development Lifecycle
 Lifecycle consists of following phases
 
 1. Initialization: Define the use case and design the solution.
