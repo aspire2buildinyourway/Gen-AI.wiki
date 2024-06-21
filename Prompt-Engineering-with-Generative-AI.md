@@ -4,6 +4,13 @@ The input you give to generate a desired output, in simple words it is an ask to
 # What is Prompt Engineering?
 Prompt Engineering is an art and science of designing effective prompts or instructions to desired responses, better the questions betters the answers. We usually use the prompt engineering to get more accurate, precise, creative and domain-specific responses. Better the context we build in the prompt, we get the better answers generated.
 
+# Importance of Prompt Engineering
+* Improving the results and validating the result relevance
+* Controlling AI Characteristics
+* Helping with difficult tasks
+* Advanced Functionalities
+* Improved user interactions
+
 Prompt Engineering helps to overcome or eliminate some of the common challenges like 
 * Model bias : Since the models are trained on wide variety of data on the web, there are high chances you may see biased results, this may be limited by better prompt techniques
 * Unpredictability : Generative AI text based models are doing predictions based on the prompt input, it generate better results with good prompts
