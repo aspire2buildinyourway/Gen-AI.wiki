@@ -1,5 +1,5 @@
 # What is a prompt?
-The input you give to generate a desired output, an ask to get the result.
+The input you give to generate a desired output, in simple words it is an ask to get the result.
 
 # What is Prompt Engineering?
 Prompt Engineering is an art and science of designing effective prompts or instructions to desired responses, better the questions betters the answers. We usually use the prompt engineering to get more accurate, precise, creative and domain-specific responses. Better the context we build in the prompt, we get the better answers generated.
