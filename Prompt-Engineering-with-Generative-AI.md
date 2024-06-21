@@ -84,8 +84,8 @@ Conversations - Build the conversations with model, to make the conversions inte
 
 ### Example 7
 Code Generation - 
-# C#
-# Write a code find the factorial of a number 
+ C#
+ Write a code find the factorial of a number 
 
 ### Example 8 - Prompt for Code generation for content as mentioned below, if you remove the """ it will follow the mentioned text instructions
 """
