@@ -10,6 +10,7 @@ Prompt Engineering is an art and science of designing effective prompts or instr
 * Helping with difficult tasks
 * Advanced Functionalities
 * Improved user interactions
+* Mastering the Verbosity and Controlling the tone
 
 Prompt Engineering helps to overcome or eliminate some of the common challenges like 
 * Model bias : Since the models are trained on wide variety of data on the web, there are high chances you may see biased results, this may be limited by better prompt techniques
