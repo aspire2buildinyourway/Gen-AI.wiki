@@ -38,7 +38,7 @@ While writing any prompt we should consider the below pointers
 * Zero-shot and Few-shot prompting - Simple prompt, general prompt with any information to prompt the model, where as few short prompt you will provide some context of what we are asking to do
 * Chain of thought - Solve Complex problems by split into chain of prompts 
 Generated Knowledge - Provide the data and train with own data
-
+* Prompt by examples - Text: 'How are you doing today' Tone: Neutral. Text: 'Hope you are having wonderful day' Tone: Excited.
 ***
 
 lets see how we can do Text Summarization using some of the techniques
@@ -107,6 +107,8 @@ Code Generation -
 {code}
 #### Fixed code
 
+### Example 10 - Prompt by examples
+Statement: 'It takes a couple of days to complete the work' Question: Can you tell me expected time of completion? Statement: 'The cake is delicious' Question: ?
 
 
 
