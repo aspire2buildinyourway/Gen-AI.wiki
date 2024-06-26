@@ -40,6 +40,7 @@ While writing any prompt we should consider the below pointers
 * Chain of thought - Solve Complex problems by split into chain of prompts 
 Generated Knowledge - Provide the data and train with own data
 * Prompt by examples - Text: 'How are you doing today' Tone: Neutral. Text: 'Hope you are having wonderful day' Tone: Excited.
+* Instruction Prompting
 ***
 
 lets see how we can do Text Summarization using some of the techniques
